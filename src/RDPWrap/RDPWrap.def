@@ -1,0 +1,4 @@
+LIBRARY "RDPWrapPro"
+
+EXPORTS
+SLGetWindowsInformationDWORD=New_SLGetWindowsInformationDWORD
